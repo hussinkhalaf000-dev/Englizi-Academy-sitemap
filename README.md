@@ -1,6 +1,6 @@
-# Englizi Planet Sitemap
+# Englizi Academy Sitemap
 
-XML Sitemap for Englizi Planet Blogger website.
+XML Sitemap for Englizi Academy Blogger website.
 
 Website:
-https://engliziplanetsite.blogspot.com/
+(https://engliziacademy.blogspot.com/)
